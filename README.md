@@ -96,15 +96,6 @@ A fully functional backend e-commerce API with layered architecture, authenticat
 
 ---
 
-### 🏢 Odoo ERP Module *(Coming Soon)*
-**Python · Odoo ORM · PostgreSQL**
-
-A custom Odoo module built to demonstrate real-world ERP module development — covering model inheritance, computed fields, business logic methods, views, and access control rules.
-
-*Repository will be pinned and linked here on completion.*
-
----
-
 ### ✈️ Travel Planner
 **Angular · TypeScript · REST APIs**
 
