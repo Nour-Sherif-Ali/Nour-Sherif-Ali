@@ -21,8 +21,6 @@ I'm a full-stack developer building a **medical ERP/CRM platform**, designing Gr
 
 I also teach SQL and programming to university students — which has sharpened my ability to think clearly about systems and communicate technical decisions precisely.
 
-Currently exploring **Odoo module development** as my next area of focus: learning the Python ORM, module architecture, and business logic patterns that power real-world ERP systems.
-
 ---
 
 ## What I'm Working On
@@ -30,8 +28,6 @@ Currently exploring **Odoo module development** as my next area of focus: learni
 **Medical ERP/CRM Platform** *(Jan 2026 – Present)*
 Building production backend services using Node.js, Express.js, GraphQL, Prisma ORM, and MySQL. Responsible for API design, legacy module refactoring, and React/TypeScript frontend features in a remote team environment.
 
-**Odoo Module Development** *(In progress)*
-Building a custom Odoo module in Python to learn the framework's ORM, inheritance model, and ERP business logic patterns — with the goal of contributing to real Odoo projects.
 
 ---
 
@@ -56,7 +52,7 @@ Building a custom Odoo module in Python to learn the framework's ORM, inheritanc
 ### Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+
 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
